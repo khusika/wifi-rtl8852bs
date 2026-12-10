@@ -334,6 +334,7 @@ static u8 r8_indir_cmd52_sdio(void *drv_adapter,
 	return pltfm_cb->sdio_cmd52_r8(drv_adapter, R_AX_SDIO_INDIRECT_DATA);
 }
 
+#if 0
 static u8 r8_dir_cmd52_sdio(void *drv_adapter,
 			    struct mac_ax_pltfm_cb *pltfm_cb, u32 adr)
 {
@@ -389,6 +390,7 @@ static u8 get_chip_id_hw_def_sdio(void *drv_adapter,
 
 	return r8_dir_cmd52_sdio(drv_adapter, pltfm_cb, adr);
 }
+#endif
 #endif
 static bool chk_get_chip_info(u8 chip_id, u8 cv)
 {

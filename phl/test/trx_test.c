@@ -91,6 +91,7 @@ static enum rtw_phl_status _phl_alloc_rx_req_pool(void *phl, u32 rx_req_num)
 	return status;
 }
 
+#if 0
 static struct rtw_test_rx *_phl_query_idle_rx_req(struct phl_info_t *phl_info)
 {
 	struct rtw_test_rx *rreq = NULL;
@@ -111,6 +112,7 @@ static struct rtw_test_rx *_phl_query_idle_rx_req(struct phl_info_t *phl_info)
 
 	return rreq;
 }
+#endif
 
 static struct rtw_test_rx *_phl_query_busy_rx_req(struct phl_info_t *phl_info)
 {
@@ -156,6 +158,7 @@ static void _phl_release_rx_req(struct phl_info_t *phl_info, struct rtw_test_rx 
 	_os_spinunlock(drv_priv, &rx_req_pool->idle_lock, _bh, NULL);
 }
 
+#if 0
 static void _phl_insert_busy_rx_req(struct phl_info_t *phl_info, struct rtw_test_rx *rreq)
 {
 	struct phl_trx_test *trx_test = (struct phl_trx_test *)phl_info->trx_test;
@@ -169,7 +172,7 @@ static void _phl_insert_busy_rx_req(struct phl_info_t *phl_info, struct rtw_test
 
 	_os_spinunlock(drv_priv, &rx_req_pool->busy_lock, _bh, NULL);
 }
-
+#endif
 
 static void _phl_free_tx_req_pool(void *phl)
 {
@@ -717,7 +720,7 @@ void rtw_phl_test_rx_callback(void *context)
 
 }
 
-
+#if 0
 static enum rtw_phl_status rtw_phl_rx_reap(void *phl, u8 *xmit_req,
 				    struct rtw_trx_test_param *param)
 {
@@ -784,6 +787,7 @@ static enum rtw_phl_status rtw_phl_rx_reap(void *phl, u8 *xmit_req,
 
 	return sts;
 }
+#endif
 
 
 static enum rtw_phl_status phl_tx_ring_test(void *phl,

@@ -6023,6 +6023,7 @@ fail:
 }
 #endif
 
+#if 0
 /*
  *
  * Return _TRUE when frame has been put to queue, otherwise return _FALSE.
@@ -6058,6 +6059,7 @@ exit:
 
 	return ret;
 }
+#endif
 
 static void xmit_dequeue(struct sta_info *sta)
 {

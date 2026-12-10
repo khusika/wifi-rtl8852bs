@@ -3078,6 +3078,7 @@ int rtw_ap_set_wep_key(_adapter *padapter, struct _ADAPTER_LINK *padapter_link,
 	return rtw_ap_set_key(padapter, padapter_link, key, alg, keyid, set_tx);
 }
 
+#if 0
 static u8 rtw_ap_bmc_frames_hdl(_adapter *padapter)
 {
 #define HIQ_XMIT_COUNTS (6)
@@ -3163,7 +3164,6 @@ static u8 rtw_ap_bmc_frames_hdl(_adapter *padapter)
 
 	_rtw_spinunlock_bh(&pxmitpriv->lock);
 
-#if 0
 	/* HIQ Check */
 	rtw_hal_get_hwreg(padapter, HW_VAR_CHK_HI_QUEUE_EMPTY, &empty);
 
@@ -3174,10 +3174,10 @@ static u8 rtw_ap_bmc_frames_hdl(_adapter *padapter)
 
 
 	printk("check if hiq empty=%d\n", empty);
-#endif
 
 	return H2C_SUCCESS;
 }
+#endif
 
 #ifdef CONFIG_NATIVEAP_MLME
 

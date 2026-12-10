@@ -775,6 +775,7 @@ static u32 halbb_ru_size_id_2_ru_alloc_7(struct bb_info *bb, u8 ru_id, u8 ru_siz
 	return ru_alloc;
 }
 
+#if 0
 static void halbb_he_sigb_7(struct bb_info *bb, struct halbb_plcp_info *in,
 		   struct plcp_tx_pre_fec_padding_setting_in_t *in_plcp,
 		   struct plcp_tx_pre_fec_padding_setting_out_t *out,
@@ -895,6 +896,7 @@ static void halbb_he_sigb_7(struct bb_info *bb, struct halbb_plcp_info *in,
 		}
 	}
 }
+#endif
 
 static void halbb_eht_sig_7(struct bb_info *bb, struct halbb_plcp_info *in,
 		   struct plcp_tx_pre_fec_padding_setting_in_t *in_plcp,
