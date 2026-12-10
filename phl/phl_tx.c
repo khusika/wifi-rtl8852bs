@@ -650,7 +650,7 @@ static void _phl_sort_ring_by_tid(struct phl_ring_status *ring_sts,
 
 }
 
-void _phl_check_tring_list(struct phl_info_t *phl_info,
+static void _phl_check_tring_list(struct phl_info_t *phl_info,
 			   struct rtw_phl_tring_list *tring_list,
 			   _os_list *sta_list)
 {

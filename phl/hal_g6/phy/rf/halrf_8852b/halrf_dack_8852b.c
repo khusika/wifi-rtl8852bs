@@ -678,7 +678,7 @@ static void halrf_dack_8852b_s1(struct rf_info *rf)
 	halrf_wreg(rf, 0x32b8, BIT(30), 0x0);
 }
 
-void halrf_dack_8852b(struct rf_info *rf)
+static void halrf_dack_8852b(struct rf_info *rf)
 {
 	halrf_dack_8852b_s0(rf);
 	halrf_dack_8852b_s1(rf);

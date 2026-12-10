@@ -462,10 +462,8 @@ extern s32 rtw_core_rx_data_post_process(_adapter *adapter, union recv_frame *pr
 enum rtw_phl_status rtw_core_rx_process(void *drv_priv);
 void process_pwrbit_data(_adapter *padapter, union recv_frame *precv_frame, struct sta_info *psta);
 void process_wmmps_data(_adapter *padapter, union recv_frame *precv_frame, struct sta_info *psta);
-#ifdef CONFIG_RTW_CORE_RXSC
 sint recv_ucast_pn_decache(union recv_frame *precv_frame);
 sint recv_bcast_pn_decache(union recv_frame *precv_frame);
-#endif /* CONFIG_RTW_CORE_RXSC */
 #endif
 
 extern void rtw_init_recvframe(union recv_frame *precvframe);

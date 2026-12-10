@@ -321,7 +321,7 @@ static u32 get_sta_link(struct mac_ax_adapter *adapter,
 	return MACSUCCESS;
 }
 
-u32 sta_link_cfg(struct mac_ax_adapter *adapter,
+static u32 sta_link_cfg(struct mac_ax_adapter *adapter,
 		 struct mac_ax_ss_link_info *link,
 		 enum mac_ax_ss_link_cfg cfg)
 {
@@ -390,7 +390,7 @@ static void set_ss_wmm_tbl(struct mac_ax_adapter *adapter,
 	MAC_REG_W32(R_AX_SS_CTRL, val32);
 }
 
-void ss_wmm_tbl_cfg(struct mac_ax_adapter *adapter,
+static void ss_wmm_tbl_cfg(struct mac_ax_adapter *adapter,
 		    struct mac_ax_ss_wmm_tbl_ctrl *ctrl,
 		    enum mac_ax_ss_wmm_tbl_cfg cfg)
 {

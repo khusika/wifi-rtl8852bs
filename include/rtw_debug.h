@@ -358,10 +358,8 @@ void dump_drv_cfg(void *sel);
 
 void rtw_sink_rtp_seq_dbg(_adapter *adapter, u8 *ehdr_pos);
 
-#ifdef CONFIG_RECV_REORDERING_CTRL
 struct sta_info;
 void sta_rx_reorder_ctl_dump(void *sel, struct sta_info *sta);
-#endif
 struct dvobj_priv;
 void dump_tx_rate_bmp(void *sel, struct dvobj_priv *dvobj);
 void dump_adapters_status(void *sel, struct dvobj_priv *dvobj);

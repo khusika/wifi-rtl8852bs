@@ -35,6 +35,7 @@ Only sync read/rtw_write_mem operations are provided.
 
 #define _HAL_IO_C_
 #include "hal_headers.h"
+#include "hal_api.h"
 
 u8 _hal_read8(struct rtw_hal_com_t *hal, u32 addr)
 {

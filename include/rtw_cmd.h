@@ -644,7 +644,6 @@ enum rtw_cmd_id {
 #ifdef CONFIG_CMD_GENERAL
 void rtw_dynamic_chk_wk_sw_hdl(_adapter *padapter);
 void rtw_dynamic_chk_wk_hw_hdl(_adapter *padapter);
-#else
-void rtw_dynamic_chk_wk_hdl(_adapter *padapter);
 #endif
+void rtw_dynamic_chk_wk_hdl(_adapter *padapter);
 #endif /* _CMD_H_ */

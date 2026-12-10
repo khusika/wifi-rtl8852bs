@@ -17,13 +17,13 @@
 #define OLD_BACKUP_RESTORE_ENABLE (0)
 
 //#ifdef RF_8852A_SUPPORT
-u8 iqk_kpath(struct rf_info *rf, enum phl_phy_idx phy_idx)
+static u8 iqk_kpath(struct rf_info *rf, enum phl_phy_idx phy_idx)
 {
 	struct halrf_iqk_ops *iqk_ops = rf->rfk_iqk_info->rf_iqk_ops;
 	return iqk_ops->iqk_kpath(rf, phy_idx);
 }
 
-void iqk_restore(struct rf_info *rf, u8 path)
+static void iqk_restore(struct rf_info *rf, u8 path)
 {
 	struct halrf_iqk_ops *iqk_ops = rf->rfk_iqk_info->rf_iqk_ops;
 	iqk_ops->iqk_restore(rf, path);
@@ -146,7 +146,7 @@ static void iqk_restore_rf_reg(struct rf_info *rf, u32 *backup_rf_reg_val, u8 rf
 */
 	}
 }
-void iqk_macbb_setting(struct rf_info *rf, enum phl_phy_idx phy_idx, u8 path)
+static void iqk_macbb_setting(struct rf_info *rf, enum phl_phy_idx phy_idx, u8 path)
 {
 #if 1
 	struct halrf_iqk_ops *iqk_ops = rf->rfk_iqk_info->rf_iqk_ops;
@@ -160,7 +160,7 @@ void iqk_macbb_setting(struct rf_info *rf, enum phl_phy_idx phy_idx, u8 path)
 	return;
 }
 
-void iqk_preset(struct rf_info *rf, u8 path)
+static void iqk_preset(struct rf_info *rf, u8 path)
 {
 #if 1
 	struct halrf_iqk_ops *iqk_ops = rf->rfk_iqk_info->rf_iqk_ops;
@@ -171,7 +171,7 @@ void iqk_preset(struct rf_info *rf, u8 path)
 	return;
 }
 
-void iqk_afebb_restore(struct rf_info *rf, enum phl_phy_idx phy_idx, u8 path)
+static void iqk_afebb_restore(struct rf_info *rf, enum phl_phy_idx phy_idx, u8 path)
 {
 #if 1
 	struct halrf_iqk_ops *iqk_ops = rf->rfk_iqk_info->rf_iqk_ops;
@@ -185,7 +185,7 @@ void iqk_afebb_restore(struct rf_info *rf, enum phl_phy_idx phy_idx, u8 path)
 	return;
 }
 
-void iqk_get_ch_info(struct rf_info *rf, enum phl_phy_idx phy_idx, u8 path)
+static void iqk_get_ch_info(struct rf_info *rf, enum phl_phy_idx phy_idx, u8 path)
 {
 #if 1
 	struct halrf_iqk_ops *iqk_ops = rf->rfk_iqk_info->rf_iqk_ops;
@@ -198,14 +198,16 @@ void iqk_get_ch_info(struct rf_info *rf, enum phl_phy_idx phy_idx, u8 path)
 	return;
 }
 
-bool iqk_mcc_page_sel(struct rf_info *rf, enum phl_phy_idx phy_idx, u8 path)
+#if 0
+static bool iqk_mcc_page_sel(struct rf_info *rf, enum phl_phy_idx phy_idx, u8 path)
 {
 	struct halrf_iqk_ops *iqk_ops = rf->rfk_iqk_info->rf_iqk_ops;
 
 	return iqk_ops->iqk_mcc_page_sel(rf, phy_idx, path);;
 }
+#endif
 
-void iqk_start_iqk(struct rf_info *rf, enum phl_phy_idx phy_idx, u8 path)
+static void iqk_start_iqk(struct rf_info *rf, enum phl_phy_idx phy_idx, u8 path)
 {
 #if 1
 	struct halrf_iqk_ops *iqk_ops = rf->rfk_iqk_info->rf_iqk_ops;

@@ -32,5 +32,6 @@ int rtw_set_scan_mode(_adapter *adapter, enum rtw_phl_scan_type scan_mode);
 int rtw_set_channel_plan(_adapter *adapter, u8 channel_plan, u8 chplan_6g, enum rtw_regd_inr inr);
 int rtw_set_country(_adapter *adapter, const char *country_code, enum rtw_regd_inr inr);
 int rtw_set_band(_adapter *adapter, u8 band);
+u8 rtw_do_join(_adapter *padapter);
 
 #endif

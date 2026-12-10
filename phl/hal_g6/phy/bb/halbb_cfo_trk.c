@@ -848,7 +848,7 @@ halbb_cfo_trk_abort(struct bb_info *bb)
 	return false;
 }
 
-void halbb_cfo_trk(struct bb_info *bb, s32 curr_cfo)
+static void halbb_cfo_trk(struct bb_info *bb, s32 curr_cfo)
 {
 	struct bb_link_info *bb_link = &bb->bb_link_i;
 	struct rtw_phl_com_t *phl = bb->phl_com;

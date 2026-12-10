@@ -1102,7 +1102,7 @@ hal_mac_get_chip_id(void *hal_com)
 #define RTW_HALMAC_SUCCESS		1
 #define MSG_PREFIX			"[MAC]"
 
-void hal_mac_msg_print(void *p, u8 dbg_level, s8 *fmt, ...)
+static void hal_mac_msg_print(void *p, u8 dbg_level, s8 *fmt, ...)
 {
 #if defined(PHL_PLATFORM_LINUX) || defined(PHL_PLATFORM_WINDOWS)
 #define MSG_LEN		100
@@ -8133,7 +8133,7 @@ rtl_hal_dump_sec_cam_tbl(struct rtw_hal_com_t *hal_com)
 	}
 }
 
-void halmac_cmd_parser(struct hal_info_t *hal_info, char input[][MAX_ARGV],
+static void halmac_cmd_parser(struct hal_info_t *hal_info, char input[][MAX_ARGV],
 		      u32 input_num, char *output, u32 out_len)
 {
 	struct mac_ax_adapter *mac = hal_to_mac(hal_info);
@@ -8142,7 +8142,7 @@ void halmac_cmd_parser(struct hal_info_t *hal_info, char input[][MAX_ARGV],
 }
 
 
-s32 halmac_cmd(struct hal_info_t *hal_info, char *input, char *output, u32 out_len)
+static s32 halmac_cmd(struct hal_info_t *hal_info, char *input, char *output, u32 out_len)
 {
 	struct mac_ax_adapter *mac = hal_to_mac(hal_info);
 

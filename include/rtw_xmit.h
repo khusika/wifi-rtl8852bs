@@ -1075,9 +1075,10 @@ void rtw_os_return_local_buf(void *priv, struct tx_local_buf *buf);
 #ifdef CONFIG_CORE_TXSC
 void core_recycle_txreq_phyaddr(_adapter *padapter, struct rtw_xmit_req *txreq);
 s32 core_tx_free_xmitframe(_adapter *padapter, struct xmit_frame *pxframe);
+#endif
 u8 *get_txreq_buffer(_adapter *padapter, u8 **txreq, u8 **pkt_list, u8 **head, u8 **tail);
 u8 tos_to_up(u8 tos);
-#endif
+enum rtw_data_rate _rate_mrate2phl(enum MGN_RATE mrate);
 #endif
 
 void core_tx_amsdu_tasklet(_adapter *padapter);

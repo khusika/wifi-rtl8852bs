@@ -691,7 +691,7 @@ void halrf_dpk_track_dbg_cmd(struct rf_info *rf, char input[][16], u32 *_used,
 #endif
 }
 
-void halrf_rx_dck_info(struct rf_info *rf, char input[][16], u32 *_used,
+static void halrf_rx_dck_info(struct rf_info *rf, char input[][16], u32 *_used,
 			 char *output, u32 *_out_len)
 {
 	struct rtw_hal_com_t *hal_i = rf->hal_com;

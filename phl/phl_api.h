@@ -1018,7 +1018,6 @@ void rtw_phl_init_chdef(struct rtw_phl_com_t *phl_com, struct rtw_chan_def *chde
 enum rtw_phl_status
 rtw_phl_txsts_rpt_config(void *phl, struct rtw_phl_stainfo_t *phl_sta);
 
-#if defined(CONFIG_USB_HCI) || defined(CONFIG_PCI_HCI)
 /* tx_ok/tx_fail are from release report*/
 enum rtw_phl_status
 rtw_phl_get_tx_ok_rpt(void *phl, struct rtw_phl_stainfo_t *phl_sta, u32 *tx_ok_cnt,
@@ -1038,8 +1037,6 @@ enum rtw_phl_status
 rtw_phl_get_tx_ra_ok_rpt(void *phl, struct rtw_phl_stainfo_t *phl_sta,
 			 u32 *tx_ok_cnt, enum phl_ac_queue qsel,
 			 u8 reset);
-
-#endif /* defined(CONFIG_USB_HCI) || defined(CONFIG_PCI_HCI) */
 
 void rtw_phl_dbg_dump_rx(void *phl, struct rtw_wifi_role_t *wrole);
 #ifdef CONFIG_PCI_HCI

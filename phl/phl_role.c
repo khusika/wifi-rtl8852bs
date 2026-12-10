@@ -603,7 +603,7 @@ static void phl_wifi_role_start_done(void *drv_priv, u8 *cmd, u32 cmd_len,
 	}
 }
 
-enum rtw_phl_status
+static enum rtw_phl_status
 phl_wifi_role_start(struct phl_info_t *phl_info,
 				struct rtw_wifi_role_t *wrole,
 				struct rtw_phl_mld_t *mld)
@@ -662,7 +662,7 @@ phl_cmd_get_cur_tsf_hdl(struct phl_info_t *phl_info, struct rtw_phl_port_tsf *ts
 		return RTW_PHL_STATUS_FAILURE;
 }
 #else
-enum rtw_phl_status
+static enum rtw_phl_status
 phl_wifi_role_start(struct phl_info_t *phl_info,
 				struct rtw_wifi_role_t *wrole,
 				struct rtw_phl_mld_t *mld)
@@ -1693,7 +1693,7 @@ static void phl_wifi_role_stop_done(void *drv_priv, u8 *cmd, u32 cmd_len,
 	}
 }
 
-enum rtw_phl_status
+static enum rtw_phl_status
 phl_wifi_role_stop(struct phl_info_t *phl_info, struct rtw_wifi_role_t *wrole)
 {
 	enum rtw_phl_status psts = RTW_PHL_STATUS_FAILURE;
@@ -1722,7 +1722,7 @@ phl_wifi_role_stop(struct phl_info_t *phl_info, struct rtw_wifi_role_t *wrole)
 	return psts;
 }
 #else
-enum rtw_phl_status
+static enum rtw_phl_status
 phl_wifi_role_stop(struct phl_info_t *phl_info, struct rtw_wifi_role_t *wrole)
 {
 	return _phl_wifi_role_stop(phl_info, wrole);
